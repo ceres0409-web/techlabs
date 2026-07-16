@@ -1,0 +1,727 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>신유경 | 테크랩스 플랫폼 서비스 기획자 포트폴리오</title>
+<meta name="description" content="미용의료 도메인, 플랫폼 서비스 운영, 데이터 기반 개선으로 증명하는 플랫폼 서비스 기획자 신유경의 테크랩스 헬스케어사업실 지원 포트폴리오입니다.">
+<meta property="og:title" content="신유경 | 테크랩스 플랫폼 서비스 기획자 포트폴리오">
+<meta property="og:description" content="사용자 관점 문제 정의, 서비스 정책·프로세스, KPI 지표 체계, 신규 플랫폼 0→1로 증명하는 서비스 기획자 포트폴리오">
+<meta name="theme-color" content="#0B1220">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<style>
+:root{
+  --ink:#101828;
+  --ink-2:#344054;
+  --muted:#667085;
+  --line:#E4E7EC;
+  --line-2:#D0D5DD;
+  --paper:#FFFFFF;
+  --bg:#F7F8FA;
+  --panel:#F2F4F7;
+  --navy:#0B1220;
+  --blue:#2563EB;
+  --blue-soft:#EFF6FF;
+  --teal:#0D9488;
+  --teal-soft:#ECFDF5;
+  --gold:#B7791F;
+  --gold-soft:#FFFAEB;
+  --rose:#D92D20;
+  --rose-soft:#FEF3F2;
+  --green:#079455;
+  --shadow:0 20px 60px rgba(16,24,40,.08);
+  --shadow-sm:0 10px 28px rgba(16,24,40,.07);
+  --radius:20px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{
+  margin:0;
+  font-family:'Pretendard','Apple SD Gothic Neo',system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.55;
+  -webkit-font-smoothing:antialiased;
+}
+a{color:inherit;text-decoration:none}
+a:focus-visible,button:focus-visible{outline:3px solid rgba(37,99,235,.35);outline-offset:3px}
+.wrap{width:min(1180px,calc(100% - 48px));margin:0 auto}
+.topbar{
+  position:sticky;
+  top:0;
+  z-index:30;
+  border-bottom:1px solid rgba(228,231,236,.86);
+  background:rgba(255,255,255,.84);
+  backdrop-filter:blur(18px) saturate(1.45);
+}
+.topbar .wrap{height:66px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;white-space:nowrap}
+.brand i{width:26px;height:26px;border-radius:8px;background:var(--navy);display:grid;place-items:center;color:#fff;font-style:normal;font-size:13px}
+.nav{display:flex;align-items:center;gap:18px;font-size:13px;color:var(--muted);font-weight:700}
+.nav a:hover{color:var(--blue)}
+.nav .contact{padding:9px 13px;border:1px solid var(--line);border-radius:999px;background:#fff;color:var(--ink)}
+section{padding:96px 0}
+.hero{
+  padding:88px 0 86px;
+  background:
+    radial-gradient(900px 420px at 18% 0%, rgba(37,99,235,.08), transparent 58%),
+    linear-gradient(180deg,#fff 0%,#F7F8FA 100%);
+}
+.hero .wrap{width:min(1500px,calc(100% - 96px))}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.18fr) minmax(500px,.82fr);gap:46px 64px;align-items:start}
+.hero-copy{max-width:900px}
+.kicker{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);background:#fff;border-radius:999px;padding:8px 13px;color:var(--ink-2);font-size:12px;font-weight:800;box-shadow:var(--shadow-sm)}
+.kicker:before{content:"";width:7px;height:7px;border-radius:50%;background:var(--green);box-shadow:0 0 0 4px rgba(7,148,85,.12)}
+h1{margin:28px 0 0;font-size:64px;line-height:1.06;letter-spacing:-.045em}
+.hero-lead-card{
+  margin:0;
+  min-height:100%;
+  padding:30px;
+  border:1px solid var(--line);
+  border-radius:24px;
+  background:rgba(255,255,255,.82);
+  box-shadow:var(--shadow-sm);
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+}
+.lead-intro{margin:0;color:var(--muted);font-size:14px;font-weight:900;letter-spacing:.08em;text-transform:uppercase}
+.lead-focus{margin:12px 0 0;font-size:22px;line-height:1.52;color:var(--ink-2);font-weight:700}
+.lead-focus b{color:var(--navy);background:linear-gradient(180deg,transparent 58%,rgba(37,99,235,.14) 0)}
+.capability-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin-top:20px}
+.capability-chip{
+  min-height:74px;
+  padding:13px 12px;
+  border:1px solid var(--line);
+  border-radius:16px;
+  background:#fff;
+  display:flex;
+  flex-direction:column;
+  justify-content:space-between;
+}
+.capability-chip span{font-size:11px;color:var(--blue);font-weight:950;letter-spacing:.08em;text-transform:uppercase}
+.capability-chip b{font-size:14px;letter-spacing:-.01em;word-break:keep-all}
+.growth-equation{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:18px}
+.eq-item{padding:8px 10px;border-radius:999px;background:var(--blue-soft);color:var(--blue);font-size:13px;font-weight:900}
+.eq-arrow{color:var(--line-2);font-weight:900}
+.hero-evidence{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1.18fr) minmax(500px,.82fr);gap:24px 64px;align-items:stretch}
+.hero-side-stack{display:grid;gap:18px}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin:0}
+.btn{display:inline-flex;align-items:center;justify-content:center;border-radius:13px;padding:13px 17px;font-size:14px;font-weight:850;border:1px solid var(--line);background:#fff;box-shadow:0 8px 22px rgba(16,24,40,.05)}
+.btn.primary{background:var(--navy);color:#fff;border-color:var(--navy)}
+.proof-strip{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin:0}
+.proof{background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px 16px;box-shadow:var(--shadow-sm);min-height:128px;display:flex;flex-direction:column;justify-content:space-between}
+.proof .num{font-size:34px;line-height:1;font-weight:950;letter-spacing:-.045em;color:var(--navy)}
+.proof .label{font-size:12.5px;color:var(--muted);font-weight:800;margin-top:14px;line-height:1.38}
+.hero-card{background:var(--navy);border-radius:28px;color:#fff;padding:24px;box-shadow:0 28px 70px rgba(11,18,32,.22)}
+.hero-card .cap{display:flex;justify-content:space-between;color:#98A2B3;font-size:12px;font-weight:800;margin-bottom:20px}
+.mini-dashboard{display:grid;gap:14px}
+.mini-row{display:grid;grid-template-columns:78px 1fr 58px;gap:12px;align-items:center;font-size:13px}
+.mini-row .bar{height:10px;background:rgba(255,255,255,.12);border-radius:999px;overflow:hidden}
+.mini-row .fill{display:block;height:100%;border-radius:999px;background:linear-gradient(90deg,#2DD4BF,#60A5FA)}
+.mini-row strong{text-align:right}
+.hero-card .memo{margin-top:22px;border:1px solid rgba(255,255,255,.12);background:rgba(255,255,255,.06);border-radius:18px;padding:18px}
+.memo h3{margin:0 0 8px;font-size:16px}
+.memo p{margin:0;color:#D0D5DD;font-size:13px}
+.section-head{display:flex;align-items:end;justify-content:space-between;gap:32px;margin-bottom:32px}
+.section-head > div{max-width:980px}
+.eyebrow{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--blue);font-weight:900;margin-bottom:9px}
+h2{font-size:42px;line-height:1.16;letter-spacing:-.035em;margin:0}
+.section-head p,.section-note{margin:12px 0 0;color:var(--muted);font-size:16px;max-width:980px;word-break:keep-all}
+.panel{background:#fff;border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow-sm)}
+.growth-map{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
+.growth-step{padding:22px;background:#fff;border:1px solid var(--line);border-radius:18px;position:relative;min-height:190px}
+.growth-step:not(:last-child):after{content:"";position:absolute;right:-12px;top:50%;width:12px;height:1px;background:var(--line-2)}
+.growth-step .idx{width:30px;height:30px;border-radius:9px;background:var(--blue-soft);color:var(--blue);display:grid;place-items:center;font-weight:900;font-size:13px}
+.growth-step h3{margin:18px 0 8px;font-size:20px;letter-spacing:-.02em}
+.growth-step p{margin:0;color:var(--muted);font-size:13px}
+.metric-pill{display:inline-flex;margin-top:14px;padding:6px 9px;border-radius:999px;background:var(--panel);font-size:12px;font-weight:800;color:var(--ink-2)}
+.dash-grid{display:grid;grid-template-columns:1.38fr .62fr;gap:18px}
+.dashboard{padding:22px}
+.dash-top{display:flex;justify-content:space-between;gap:18px;align-items:center;margin-bottom:18px}
+.dash-top h3{margin:0;font-size:18px}
+.dash-top span{font-size:12px;color:var(--muted);font-weight:700}
+.kpi-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.kpi{border:1px solid var(--line);border-radius:14px;padding:14px;background:#fff}
+.kpi .name{font-size:12px;color:var(--muted);font-weight:800}
+.kpi .value{font-size:26px;font-weight:900;letter-spacing:-.03em;margin-top:5px}
+.kpi .delta{font-size:12px;margin-top:4px;color:var(--green);font-weight:800}
+.funnel-chart{margin-top:18px;border:1px solid var(--line);border-radius:18px;padding:18px;background:linear-gradient(180deg,#fff,#F9FAFB)}
+.funnel-row{display:grid;grid-template-columns:92px 1fr 62px;gap:12px;align-items:center;margin:11px 0;font-size:13px;font-weight:800}
+.funnel-track{height:18px;background:#EAECF0;border-radius:999px;overflow:hidden}
+.funnel-fill{height:100%;background:linear-gradient(90deg,var(--blue),var(--teal));border-radius:999px}
+.alert-stack{display:grid;gap:12px}
+.alert{padding:18px;border-radius:18px;border:1px solid var(--line);background:#fff}
+.alert b{display:block;font-size:14px;margin-bottom:7px}
+.alert p{margin:0;color:var(--muted);font-size:13px}
+.alert.blue{background:var(--blue-soft);border-color:#BFDBFE}
+.alert.gold{background:var(--gold-soft);border-color:#FEDF89}
+.alert.green{background:var(--teal-soft);border-color:#A7F3D0}
+.result-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.result-card{padding:22px}
+.result-card .big{font-size:42px;line-height:1;font-weight:950;letter-spacing:-.04em}
+.result-card .tag{display:inline-block;margin:12px 0 14px;padding:5px 8px;border-radius:999px;background:var(--panel);font-size:12px;color:var(--muted);font-weight:850}
+.psr{display:grid;gap:9px}
+.psr div{border-top:1px solid var(--line);padding-top:10px;font-size:13px;color:var(--ink-2)}
+.psr b{color:var(--ink);margin-right:7px}
+.case-grid{display:grid;gap:18px}
+.case{display:grid;grid-template-columns:310px 1fr;border:1px solid var(--line);border-radius:24px;background:#fff;overflow:hidden;box-shadow:var(--shadow-sm)}
+.case-side{background:var(--navy);color:#fff;padding:26px}
+.case-side .label{font-size:12px;color:#98A2B3;font-weight:900;letter-spacing:.12em;text-transform:uppercase}
+.case-side h3{margin:12px 0 10px;font-size:26px;line-height:1.18;letter-spacing:-.03em}
+.case-side p{margin:0;color:#D0D5DD;font-size:14px}
+.case-matrix{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line)}
+.case-cell{background:#fff;padding:20px;min-height:134px}
+.case-cell .t{font-size:12px;font-weight:950;color:var(--blue);letter-spacing:.08em;text-transform:uppercase}
+.case-cell p{margin:9px 0 0;font-size:13.5px;color:var(--ink-2)}
+.operating-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.op{background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px 16px;min-height:120px;display:flex;flex-direction:column;justify-content:center}
+.op .step{font-size:11px;color:var(--blue);font-weight:950;letter-spacing:.08em;text-transform:uppercase}
+.op strong{font-size:16px;margin-top:8px}
+.op span{font-size:12.5px;color:var(--muted);margin-top:6px}
+.crm{display:grid;grid-template-columns:repeat(8,1fr);gap:10px}
+.journey{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px;min-height:132px;position:relative}
+.journey:not(:last-child):after{content:"";position:absolute;right:-9px;top:37px;width:8px;height:1px;background:var(--line-2)}
+.journey .day{font-size:11px;color:var(--muted);font-weight:900}
+.journey h3{margin:8px 0;font-size:15px}
+.journey p{margin:0;color:var(--muted);font-size:12px}
+.sheet-ui{overflow:hidden}
+.sheet-bar{display:flex;align-items:center;gap:10px;padding:14px 18px;background:#fff;border-bottom:1px solid var(--line)}
+.sheet-dot{width:12px;height:12px;border-radius:50%;background:var(--green);box-shadow:20px 0 0 var(--gold),40px 0 0 #F04438}
+.sheet-title{margin-left:46px;font-size:13px;font-weight:850;color:var(--ink-2)}
+.sheet-wrap{overflow-x:auto}
+table{border-collapse:collapse;width:100%;min-width:900px;font-size:12.5px;background:#fff}
+th,td{border:1px solid var(--line);padding:10px 12px;text-align:left;white-space:nowrap}
+th{background:#F9FAFB;color:var(--muted);font-weight:900}
+td.good{color:var(--green);font-weight:900}
+td.warn{color:var(--rose);font-weight:900}
+td.formula{color:var(--blue);font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12px}
+.automation-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:16px}
+.auto{padding:16px;background:#fff;border:1px solid var(--line);border-radius:16px}
+.auto b{font-size:13px}
+.auto p{font-size:12px;color:var(--muted);margin:6px 0 0}
+.tool-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
+.tool{padding:18px;border:1px solid var(--line);border-radius:18px;background:#fff;display:flex;align-items:center;gap:12px}
+.logo{width:36px;height:36px;border-radius:12px;display:grid;place-items:center;font-weight:950;color:#fff;font-size:13px}
+.logo.gs{background:#0F9D58}.logo.sb{background:#3ECF8E}.logo.ai{background:#0B1220}.logo.cl{background:#CC785C}.logo.gh{background:#111827}
+.fit-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.fit{padding:22px;border-left:4px solid var(--blue)}
+.fit h3{margin:0 0 12px;font-size:20px}
+.fit .match{display:grid;gap:8px}
+.fit .match div{font-size:13px;color:var(--ink-2);padding:10px;background:var(--panel);border-radius:12px}
+.fit.wide{grid-column:1/-1}
+.plus-strip{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.plus-chip{display:inline-flex;align-items:center;gap:8px;padding:11px 15px;border:1px solid var(--line);border-radius:999px;background:#fff;font-size:13px;font-weight:800;color:var(--ink-2);box-shadow:var(--shadow-sm)}
+.plus-chip:before{content:"";width:7px;height:7px;border-radius:50%;background:var(--teal)}
+.closing{background:var(--navy);color:#fff;padding:84px 0}
+.closing-grid{display:grid;grid-template-columns:1fr auto;gap:32px;align-items:end}
+.closing h2{font-size:48px}
+.closing p{color:#D0D5DD;max-width:760px;font-size:18px}
+.closing .contact-card{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:18px;padding:20px;min-width:280px}
+.contact-card a{display:block;color:#fff;font-weight:800;margin-top:8px}
+.foot{padding:24px 0;color:var(--muted);font-size:12px;text-align:center;background:#fff;border-top:1px solid var(--line)}
+.reveal{opacity:0;transform:translateY(14px);transition:opacity .55s ease,transform .55s ease}
+.reveal.on{opacity:1;transform:none}
+@media(max-width:1040px){
+  .hero-grid,.hero-evidence,.dash-grid,.closing-grid{grid-template-columns:1fr}
+  .hero{padding-top:82px}
+  .hero .wrap{width:min(100% - 48px,1180px)}
+  .hero-card{max-width:720px}
+  .capability-grid{grid-template-columns:repeat(3,1fr)}
+  .growth-map,.result-grid,.fit-grid{grid-template-columns:1fr 1fr}
+  .case{grid-template-columns:1fr}
+  .case-matrix{grid-template-columns:1fr 1fr}
+  .operating-grid{grid-template-columns:1fr 1fr}
+  .crm{grid-template-columns:repeat(4,1fr)}
+  .tool-grid{grid-template-columns:repeat(3,1fr)}
+}
+@media(max-width:760px){
+  .wrap{width:min(100% - 32px,1180px)}
+  .hero .wrap{width:min(100% - 32px,1180px)}
+  .nav a:not(.contact){display:none}
+  section{padding:64px 0}
+  .hero{padding:62px 0 58px}
+  h1{font-size:44px}
+  h2{font-size:32px}
+  .hero-lead-card{padding:18px;border-radius:20px}
+  .lead-focus{font-size:18px}
+  .capability-grid{grid-template-columns:1fr 1fr}
+  .proof .num{font-size:30px}
+  .proof-strip,.kpi-grid,.growth-map,.result-grid,.case-matrix,.automation-grid,.fit-grid,.tool-grid,.operating-grid{grid-template-columns:1fr}
+  .crm{grid-template-columns:1fr 1fr}
+}
+@media(max-width:520px){
+  .crm,.capability-grid{grid-template-columns:1fr}
+}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .reveal{opacity:1;transform:none;transition:none}
+}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="페이지 맨 위로"><i>SP</i> 신유경 | Platform Service Planner</a>
+    <nav class="nav" aria-label="주요 섹션">
+      <a href="#why">Why Techlabs</a>
+      <a href="#framework">Framework</a>
+      <a href="#dashboard">Metrics</a>
+      <a href="#cases">Case</a>
+      <a href="#system">System</a>
+      <a href="#fit">JD Fit</a>
+      <a class="contact" href="mailto:ceres0409@gmail.com">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <div class="kicker">Techlabs — 플랫폼 서비스 기획자 (헬스케어사업실) 지원</div>
+        <h1>VOC와 행동 데이터를 해석해<br>개선안으로 바꾸는<br>플랫폼 서비스 기획자</h1>
+      </div>
+      <aside class="hero-card" aria-label="서비스 기획 지표 요약 대시보드">
+        <div class="cap"><span>Service Metrics Board</span><span>Monthly Planner View</span></div>
+        <div class="mini-dashboard">
+          <div class="mini-row"><span>방문 전환</span><div class="bar"><i class="fill" style="width:68%"></i></div><strong>+7%p</strong></div>
+          <div class="mini-row"><span>객단가</span><div class="bar"><i class="fill" style="width:74%"></i></div><strong>+21%</strong></div>
+          <div class="mini-row"><span>재방문</span><div class="bar"><i class="fill" style="width:63%"></i></div><strong>+10%p</strong></div>
+          <div class="mini-row"><span>오픈 안정화</span><div class="bar"><i class="fill" style="width:80%"></i></div><strong>80%</strong></div>
+          <div class="mini-row"><span>병원 제휴</span><div class="bar"><i class="fill" style="width:58%"></i></div><strong>10곳</strong></div>
+        </div>
+        <div class="memo">
+          <h3>기획자의 질문</h3>
+          <p>기능이 나갔는가보다 중요한 것은 “사용자는 어디서 이탈했고, 지표는 그 이유를 말해주고 있는가”입니다.</p>
+        </div>
+      </aside>
+      <div class="hero-evidence">
+        <div class="hero-lead-card" aria-label="핵심 경험과 기획 관점">
+          <p class="lead-intro">Experience Scope</p>
+          <div class="capability-grid">
+            <div class="capability-chip"><span>01</span><b>플랫폼 서비스 기획·운영</b></div>
+            <div class="capability-chip"><span>02</span><b>서비스 정책·프로세스</b></div>
+            <div class="capability-chip"><span>03</span><b>지표 분석·개선</b></div>
+            <div class="capability-chip"><span>04</span><b>신규 플랫폼 0→1</b></div>
+            <div class="capability-chip"><span>05</span><b>제휴·파트너십</b></div>
+          </div>
+          <p class="lead-focus">
+            기획을 잘한다는 것은 결국 <b>사용자 친화적으로 사고하는 것</b>입니다.
+            저는 VOC와 인앱 행동 데이터를 해석해 <b>개선 방향을 도출해온</b> 플랫폼 서비스 기획자입니다.
+          </p>
+          <div class="growth-equation" aria-label="서비스 기획 개선 루프">
+            <span class="eq-item">문제 정의</span><span class="eq-arrow">→</span>
+            <span class="eq-item">데이터 해석</span><span class="eq-arrow">→</span>
+            <span class="eq-item">기능·정책 기획</span><span class="eq-arrow">→</span>
+            <span class="eq-item">협업 실행</span><span class="eq-arrow">→</span>
+            <span class="eq-item">지표 검증</span>
+          </div>
+        </div>
+        <div class="hero-side-stack">
+          <div class="hero-actions">
+            <a class="btn primary" href="#dashboard">지표 체계 보기</a>
+            <a class="btn" href="#cases">Case Study 보기</a>
+          </div>
+          <div class="proof-strip">
+            <div class="proof"><div class="num">+7%p</div><div class="label">상담/예약 대비 방문 전환 개선</div></div>
+            <div class="proof"><div class="num">+21%</div><div class="label">상품 구조 개선 후 객단가</div></div>
+            <div class="proof"><div class="num">+10%p</div><div class="label">CRM 후속관리 3개월 재방문률</div></div>
+            <div class="proof"><div class="num">10곳</div><div class="label">의료기관 제휴 구조 구축</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="why">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">Why Techlabs</div>
+          <h2>병원과 사용자, 양쪽을 아는 기획자가<br>필요한 자리라고 생각합니다</h2>
+          <p>채용 공고와 테크랩스의 사업 구조를 확인하고, 헬스케어사업실의 플랫폼 서비스 기획자가 풀어야 할 문제를 정리했습니다.</p>
+        </div>
+      </div>
+      <div class="fit-grid">
+        <article class="panel fit reveal">
+          <h3>테크랩스의 지금</h3>
+          <div class="match">
+            <div>미용의료 병의원의 성장을 만드는 풀퍼널 마케팅 역량과, 누적 다운로드 1,800만 점신으로 증명한 플랫폼 운영 역량을 함께 보유</div>
+            <div>헬스케어사업실은 두 역량이 만나는 지점에서 서비스를 기획·운영·고도화하는 조직</div>
+          </div>
+        </article>
+        <article class="panel fit reveal">
+          <h3>헬스케어 플랫폼의 과제</h3>
+          <div class="match">
+            <div>의료 서비스는 정보 비대칭과 신뢰의 장벽이 높아, 사용자 관점의 문제 정의가 어느 도메인보다 중요합니다</div>
+            <div>병원의 운영 논리와 사용자의 이용 흐름을 동시에 이해해야 기능과 정책이 현장에서 작동합니다</div>
+          </div>
+        </article>
+        <article class="panel fit reveal">
+          <h3>그래서 제가 하려는 일</h3>
+          <div class="match">
+            <div>병원 네트워크를 0에서 만들며 병원 현장을, 미용의료 화상상담 플랫폼을 운영하며 사용자를 실무로 경험</div>
+            <div>공고의 표현 그대로 — 사용자 관점에서 문제를 정의하고 서비스 개선 방안을 기획하는 기획자</div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="career">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">Platform Career</div>
+          <h2>커리어의 무대가 계속 플랫폼이었습니다</h2>
+          <p>구독 멤버십, 유학 매칭, 병원 네트워크, 화상상담까지 — 서비스의 형태는 달랐지만 사용자와 공급자를 연결하는 플랫폼을 기획하고 운영하는 일을 해왔습니다.</p>
+        </div>
+      </div>
+      <div class="operating-grid reveal">
+        <div class="op"><span class="step">Step 01 · Merge</span><strong>포인트·멤버십 플랫폼</strong><span>머지포인트 DAU·MAU 매일 모니터링과 지표 개선 전략, 소비자 VOC 기반 UX 개선 의견 제시</span></div>
+        <div class="op"><span class="step">Step 02 · Abroadin</span><strong>유학 플랫폼</strong><span>사업기획 — 신사업 BM·MVP 설계, 플랫폼 사업 직접 수행</span></div>
+        <div class="op"><span class="step">Step 03 · Director Holdings</span><strong>병원 네트워크 0→1</strong><span>창업 셋업 멤버 — 브랜딩·운영 체계·CRM·데이터 전 영역 구축</span></div>
+        <div class="op"><span class="step">Step 04 · Medihim</span><strong>의료뷰티 플랫폼</strong><span>화상상담 플랫폼 이뻐(IPPEO) 운영 — 크로스보더 서비스 기획·운영</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="framework">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">Service Planning Loop</div>
+          <h2>서비스 기획은 한 번의 기능 출시가 아니라<br>문제 정의부터 지표 검증까지의 루프입니다</h2>
+          <p>기획을 잘한다는 것은 사용자 친화적으로 사고하는 것이고, 그러려면 VOC와 인앱 행동 데이터를 유의미하게 해석해 개선 방향을 도출할 수 있어야 합니다. 실제 서비스 운영에서 이 루프를 반복해왔습니다.</p>
+        </div>
+      </div>
+      <div class="growth-map reveal">
+        <div class="growth-step"><div class="idx">01</div><h3>Define</h3><p>만족도 조사로 VOC를 직접 확보하고, 행동 데이터와 함께 사용자가 이탈하는 지점과 이유를 정의합니다.</p><span class="metric-pill">만족도 조사 · VOC</span></div>
+        <div class="growth-step"><div class="idx">02</div><h3>Analyze</h3><p>접수된 의견을 유형화해 대시보드로 집계하고, 최다 접수 유형부터 개선 우선순위를 정합니다.</p><span class="metric-pill">유형화 · 우선순위</span></div>
+        <div class="growth-step"><div class="idx">03</div><h3>Design</h3><p>기능과 정책, 운영 프로세스로 개선안을 설계하고 우선순위를 정합니다.</p><span class="metric-pill">기능 · 정책 기획</span></div>
+        <div class="growth-step"><div class="idx">04</div><h3>Ship</h3><p>개발, 디자인, 마케팅, 운영과 협업해 일정과 요건을 관리하며 실행합니다.</p><span class="metric-pill">프로젝트 관리</span></div>
+        <div class="growth-step"><div class="idx">05</div><h3>Measure</h3><p>전환율과 매출 지표로 검증하고, 다음 개선의 입력으로 되돌립니다.</p><span class="metric-pill">지표 검증 · 고도화</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="dashboard">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">Service Metrics</div>
+          <h2>서비스 지표는 보고서가 아니라<br>상시 운영하는 보드로 관리합니다</h2>
+          <p>DAU·MAU 같은 트래픽 지표부터 전환율, 매출까지 하나의 보드로 연결해 경영진과 실무자가 같은 숫자를 보도록 설계합니다. 머지포인트에서 DAU·MAU를 매일 읽던 감각으로, 운영 KPI 4종 퍼널 체계를 직접 설계해 월간 운영했습니다.</p>
+        </div>
+      </div>
+      <div class="dash-grid">
+        <div class="panel dashboard reveal">
+          <div class="dash-top"><h3>플랫폼 서비스 월간 지표 보드</h3><span>운영 KPI 4종 퍼널 · 실제 운영 구조</span></div>
+          <div class="kpi-grid">
+            <div class="kpi"><div class="name">방문 전환</div><div class="value">+7%p</div><div class="delta">응대 병목 재설계</div></div>
+            <div class="kpi"><div class="name">객단가</div><div class="value">+21%</div><div class="delta">상품 구조 개선</div></div>
+            <div class="kpi"><div class="name">재방문</div><div class="value">+10%p</div><div class="delta">CRM 3개월</div></div>
+            <div class="kpi"><div class="name">오픈 안정화</div><div class="value">80%</div><div class="delta">3개월 내 매출</div></div>
+            <div class="kpi"><div class="name">병원 제휴</div><div class="value">10곳</div><div class="delta">공급자 네트워크</div></div>
+            <div class="kpi"><div class="name">상담 채널</div><div class="value">단일화</div><div class="delta">LINE 표준화</div></div>
+            <div class="kpi"><div class="name">AI 리포트</div><div class="value">자동화</div><div class="delta">수작업 보고 대체</div></div>
+            <div class="kpi"><div class="name">운영 KPI</div><div class="value">4종</div><div class="delta">퍼널 정례 운영</div></div>
+          </div>
+          <div class="funnel-chart" aria-label="운영 KPI 4종 퍼널">
+            <div class="funnel-row"><span>유치</span><div class="funnel-track"><i class="funnel-fill" style="width:100%"></i></div><strong>KPI 01</strong></div>
+            <div class="funnel-row"><span>화상상담</span><div class="funnel-track"><i class="funnel-fill" style="width:64%"></i></div><strong>KPI 02</strong></div>
+            <div class="funnel-row"><span>결제</span><div class="funnel-track"><i class="funnel-fill" style="width:44%"></i></div><strong>KPI 03</strong></div>
+            <div class="funnel-row"><span>시술 전환</span><div class="funnel-track"><i class="funnel-fill" style="width:30%"></i></div><strong>KPI 04</strong></div>
+          </div>
+        </div>
+        <aside class="alert-stack reveal">
+          <div class="alert blue"><b>Planner Alert 01 · 전환 하락 감지</b><p>퍼널 단계별 지표를 분리해 하락 구간을 특정하고, 응대 스크립트와 정책을 조정합니다.</p></div>
+          <div class="alert gold"><b>Planner Alert 02 · 세그먼트 편차</b><p>사용자 세그먼트별 성과를 분리해 콘텐츠와 기능 개선의 우선순위를 재정렬합니다.</p></div>
+          <div class="alert green"><b>Planner Alert 03 · 리텐션 기회</b><p>사후케어 D+30 리마인드와 상태 기반 메시지로 재방문 시나리오를 운영합니다.</p></div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section id="results">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">Results With Reasons</div>
+          <h2>숫자는 결과, 기획자는 이유까지 설명합니다</h2>
+          <p>미용의료 소비자를 대상으로 한 서비스 운영에서 검증한 개선 레버입니다. 헬스케어 플랫폼의 전환·리텐션 설계에 같은 구조가 적용됩니다.</p>
+        </div>
+      </div>
+      <div class="result-grid">
+        <article class="panel result-card reveal">
+          <div class="big">+7%p</div><span class="tag">전환율</span>
+          <div class="psr">
+            <div><b>Problem</b>문의는 있으나 방문 전환이 낮음</div>
+            <div><b>Solution</b>응대 스크립트, 예약 리마인드, 채널별 CTA 재정비</div>
+            <div><b>Result</b>상담/예약 대비 방문 전환 개선</div>
+          </div>
+        </article>
+        <article class="panel result-card reveal">
+          <div class="big">+21%</div><span class="tag">객단가</span>
+          <div class="psr">
+            <div><b>Problem</b>저가 이벤트 중심으로 매출 질 저하</div>
+            <div><b>Solution</b>니즈별 패키지, 업셀링 포인트, 상품 믹스 재구성</div>
+            <div><b>Result</b>평균 결제액 상승</div>
+          </div>
+        </article>
+        <article class="panel result-card reveal">
+          <div class="big">+10%p</div><span class="tag">재방문</span>
+          <div class="psr">
+            <div><b>Problem</b>첫 방문 이후 후속관리 부재</div>
+            <div><b>Solution</b>D+1/D+7/D+30 CRM 시나리오와 리마인드 메시지 설계</div>
+            <div><b>Result</b>3개월 재방문률 개선</div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="cases">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">Case Studies</div>
+          <h2>프로젝트를 경력 나열이 아니라<br>기획자의 사고 과정으로 보여줍니다</h2>
+        </div>
+      </div>
+      <div class="case-grid">
+        <article class="case reveal">
+          <div class="case-side">
+            <div class="label">Case 01 · Platform Service Operations</div>
+            <h3>화상상담 플랫폼의 퍼널과 정책을 운영하다</h3>
+            <p>이뻐(IPPEO) · 미용의료 화상상담 플랫폼 서비스 운영</p>
+          </div>
+          <div class="case-matrix">
+            <div class="case-cell"><div class="t">Problem</div><p>일본 사용자 대상 화상상담 플랫폼에서 상담 접수부터 시술 전환까지, 어느 단계에서 사용자가 이탈하는지 보이지 않았습니다.</p></div>
+            <div class="case-cell"><div class="t">Analysis</div><p>만족도 조사로 VOC를 확보하고 접수된 의견을 유형화해 집계했으며, 사용자 여정을 상담 접수, 화상상담, 예약 결제, 시술 전환으로 분해해 이탈 지점을 정의했습니다.</p></div>
+            <div class="case-cell"><div class="t">Hypothesis</div><p>기능 추가보다 응대 정책과 운영 프로세스의 표준화가 전환과 사용자 경험을 먼저 바꿀 수 있습니다.</p></div>
+            <div class="case-cell"><div class="t">Action</div><p>고객 등급별 차등 서비스 기준의 응대 매뉴얼을 표준화하고, 케어 메시지 코드 체계와 발송 자동화를 구축했으며, 사용자 의견을 분석해 기능·정책 개선 의견을 제품에 전달했습니다.</p></div>
+            <div class="case-cell"><div class="t">Result</div><p>담당자가 바뀌어도 같은 품질로 운영되는 서비스 정책 체계가 정착했고, VOC가 개선 기획으로 이어지는 루프가 만들어졌습니다.</p></div>
+            <div class="case-cell"><div class="t">Learning</div><p>플랫폼 서비스의 품질은 화면이 아니라, 화면 뒤의 정책과 운영 프로세스가 결정합니다.</p></div>
+          </div>
+        </article>
+        <article class="case reveal">
+          <div class="case-side">
+            <div class="label">Case 02 · Data &amp; AI System</div>
+            <h3>흩어진 데이터를 의사결정하는 대시보드로 만들다</h3>
+            <p>이뻐(IPPEO) · CRM 대시보드 직접 구축</p>
+          </div>
+          <div class="case-matrix">
+            <div class="case-cell"><div class="t">Problem</div><p>상담과 고객 데이터가 앱, 시트, 메신저에 흩어져 있어 어느 단계에서 전환이 새는지 볼 수 없었습니다.</p></div>
+            <div class="case-cell"><div class="t">Analysis</div><p>필요한 것은 새 툴 도입이 아니라, 데이터를 한 화면으로 모으고 다음 액션을 알려주는 지표 시스템이었습니다.</p></div>
+            <div class="case-cell"><div class="t">Hypothesis</div><p>개발 리소스가 없어도 AI를 활용하면 기획자가 직접 시스템을 구축하고 개선할 수 있습니다.</p></div>
+            <div class="case-cell"><div class="t">Action</div><p>PHP, Supabase, OpenAI 기반 CRM 대시보드를 직접 구축했습니다. 상담 동기화, AI 의견 분석, 전환예정 고객과 기대매출 자동 집계, AI 리포트 생성까지 운영합니다.</p></div>
+            <div class="case-cell"><div class="t">Result</div><p>상담부터 전환까지의 여정이 하나의 대시보드로 통합되고, 수작업 보고가 자동 집계로 대체되었습니다.</p></div>
+            <div class="case-cell"><div class="t">Learning</div><p>직접 만들어본 경험은 데이터 구조와 개발 프로세스를 이해하고, 개발팀과 구체적인 언어로 소통하는 힘이 됩니다.</p></div>
+          </div>
+        </article>
+        <article class="case reveal">
+          <div class="case-side">
+            <div class="label">Case 03 · New Platform 0→1 &amp; Partnership</div>
+            <h3>발굴부터 안정화까지, 신규 서비스를 완주하다</h3>
+            <p>디렉터홀딩스 · 메디힘 — 0→1 구축과 제휴 운영</p>
+          </div>
+          <div class="case-matrix">
+            <div class="case-cell"><div class="t">Problem</div><p>병원 네트워크 사업과 일본 크로스보더 사업 모두, 브랜드도 운영 체계도 접점도 없는 0의 상태에서 시작해야 했습니다.</p></div>
+            <div class="case-cell"><div class="t">Analysis</div><p>사용자 여정을 유치, 상담, 방문, 시술, 사후케어로 분해해 단계마다 필요한 신뢰 장치와 운영 구조를 정의했습니다.</p></div>
+            <div class="case-cell"><div class="t">Hypothesis</div><p>신규 서비스는 마케팅 이전에, 공급자와 사용자가 모두 신뢰할 수 있는 운영 설계가 먼저 서야 합니다.</p></div>
+            <div class="case-cell"><div class="t">Action</div><p>창업 셋업 멤버로 브랜딩부터 CRM까지 전 영역을 구축했고, 도쿄 상담회라는 신규 채널을 기획해 클리닉 3곳과 현지 파트너를 조율하며 현장 운영까지 완주했습니다.</p></div>
+            <div class="case-cell"><div class="t">Result</div><p>의료기관 약 10곳의 제휴 구조가 구축되었고, 신규 채널이 일회성 이벤트가 아닌 반복 운영 가능한 구조로 정착했습니다.</p></div>
+            <div class="case-cell"><div class="t">Learning</div><p>제휴는 계약이 아니라 양쪽의 운영이 맞물리는 설계이며, 0→1은 안정화까지 가야 완성입니다.</p></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="journey">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">User Journey Operations</div>
+          <h2>유입부터 재방문까지, 사용자 여정을 운영합니다</h2>
+        </div>
+      </div>
+      <div class="crm reveal">
+        <div class="journey"><div class="day">Touch 01</div><h3>유입</h3><p>채널별 유입 · 콘텐츠 접점</p></div>
+        <div class="journey"><div class="day">Touch 02</div><h3>상담</h3><p>단일 채널 응대 표준화</p></div>
+        <div class="journey"><div class="day">Touch 03</div><h3>화상상담</h3><p>니즈 기반 제안</p></div>
+        <div class="journey"><div class="day">Touch 04</div><h3>결제</h3><p>예약 확정 · 일정 관리</p></div>
+        <div class="journey"><div class="day">Touch 05</div><h3>방문 · 경험</h3><p>현장 품질 관리</p></div>
+        <div class="journey"><div class="day">D+1</div><h3>안심</h3><p>주의사항 · 만족 확인</p></div>
+        <div class="journey"><div class="day">D+7</div><h3>케어</h3><p>상태 확인 · 이슈 감지</p></div>
+        <div class="journey"><div class="day">D+30</div><h3>재방문</h3><p>상태 기반 리마인드</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="system">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">AI Operating System</div>
+          <h2>대시보드는 보고서가 아니라<br>기획자의 운영 시스템입니다</h2>
+          <p>비개발자이지만 AI를 활용해 CRM 지표 시스템을 직접 구축하고, 배포와 개선까지 상시 운영합니다.</p>
+        </div>
+      </div>
+      <div class="panel sheet-ui reveal">
+        <div class="sheet-bar"><span class="sheet-dot"></span><span class="sheet-title">IPPEO_CRM_OS · SYNC / AI ANALYSIS / KPI BOARD / REPORT</span></div>
+        <div class="sheet-wrap">
+          <table>
+            <thead>
+              <tr><th>View</th><th>Source</th><th>Function</th><th>Pipeline / Logic</th><th>Status</th><th>Planner Decision</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>SYNC</td><td>화상상담 앱</td><td>상담 기록 동기화</td><td class="formula">app → Supabase pull · 날짜 정규화</td><td class="good">자동 수집</td><td>누락 없는 고객 원장 유지</td></tr>
+              <tr><td>AI_ANALYSIS</td><td>고객 의견 텍스트</td><td>니즈 · 의향 분석</td><td class="formula">OpenAI 분석 → 분류 · 재분석 큐</td><td class="good">자동 분석</td><td>전환 가능 고객 우선 대응</td></tr>
+              <tr><td>KPI_BOARD</td><td>상담 · 결제 데이터</td><td>전환예정 · 기대매출</td><td class="formula">전환예정 고객 × 예상매출 자동 집계</td><td class="warn">병목 감지</td><td>월별 전환 시나리오 조정</td></tr>
+              <tr><td>REPORT</td><td>통합 데이터</td><td>AI 상담 리포트</td><td class="formula">상담 요약 → 리포트 자동 생성</td><td class="good">보고 자동화</td><td>수작업 보고 대체</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+      <div class="automation-grid reveal">
+        <div class="auto"><b>상담 기록 동기화</b><p>앱과 DB를 자동 동기화해 고객 원장을 하나로 유지합니다.</p></div>
+        <div class="auto"><b>AI 의견 분석</b><p>사용자 의견을 AI가 분석해 니즈와 전환 의향을 분류합니다.</p></div>
+        <div class="auto"><b>전환예정 · 기대매출 집계</b><p>전환예정 고객과 기대매출을 자동 집계해 KPI로 연결합니다.</p></div>
+        <div class="auto"><b>리포트 자동 생성</b><p>AI 상담 리포트로 수작업 보고를 대체합니다.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="tools">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">Planner Tool Stack</div>
+          <h2>빠른 실행을 위한 기획자 도구 체계</h2>
+        </div>
+      </div>
+      <div class="tool-grid reveal">
+        <div class="tool"><div class="logo gs">GS</div><div><b>Google Sheets</b><span>KPI OS / 발송 자동화</span></div></div>
+        <div class="tool"><div class="logo sb">SB</div><div><b>Supabase</b><span>고객 DB / SQL 데이터</span></div></div>
+        <div class="tool"><div class="logo ai">AI</div><div><b>OpenAI API</b><span>고객 분석 / 리포트</span></div></div>
+        <div class="tool"><div class="logo cl">C</div><div><b>Claude</b><span>시스템 구축 / 문서화</span></div></div>
+        <div class="tool"><div class="logo gh">GH</div><div><b>GitHub · Render</b><span>배포 자동화</span></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="fit">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">Techlabs JD Fit</div>
+          <h2>채용 공고의 담당업무 일곱 가지,<br>전부 해본 일로 답합니다</h2>
+          <p>아래 Fit은 채용 공고의 담당업무 7개를 순서 그대로 옮겨, 실제 수행한 업무를 하나씩 대응시켜 구성했습니다.</p>
+        </div>
+      </div>
+      <div class="fit-grid">
+        <article class="panel fit reveal">
+          <h3>01 · 자사 플랫폼 서비스 기획 및 운영</h3>
+          <div class="match">
+            <div>미용의료 화상상담 플랫폼 이뻐(IPPEO)의 서비스 운영 — 상담 접수부터 시술 전환까지 퍼널 단계별 관리</div>
+            <div>VOC와 데이터를 근거로 서비스 고도화 의견을 제품에 반영되도록 전달</div>
+          </div>
+        </article>
+        <article class="panel fit reveal">
+          <h3>02 · 서비스 정책 및 운영 프로세스 수립·개선</h3>
+          <div class="match">
+            <div>고객 등급별 차등 서비스 기준의 응대 매뉴얼 표준화 — 운영 효율성과 사용자 경험을 함께 개선</div>
+            <div>케어 메시지 코드 체계와 발송 자동화로 담당자가 바뀌어도 같은 품질로 운영되는 정책 구조 구축</div>
+          </div>
+        </article>
+        <article class="panel fit reveal">
+          <h3>03 · 신규 기능 및 콘텐츠 기획</h3>
+          <div class="match">
+            <div>만족도 조사로 VOC를 확보하고 의견을 유형화해 대시보드로 집계 — 최다 접수 유형부터 개선 우선순위 정리</div>
+            <div>사용자 의견을 AI로 분석해 니즈와 전환 의향을 분류하고, 개선 기획의 근거 데이터로 활용</div>
+            <div>고객 상태 기반 케어 메시지 콘텐츠(D+1/D+7/D+30 시나리오)를 기획해 정례 운영</div>
+          </div>
+        </article>
+        <article class="panel fit reveal">
+          <h3>04 · 프로젝트 관리</h3>
+          <div class="match">
+            <div>발주처로서 대행사·개발사를 핸들링하며 일정, 요건, 성과를 관리</div>
+            <div>도쿄 상담회 프로젝트에서 클리닉 3곳, 현지 파트너, 마케팅 실행을 조율해 완주</div>
+          </div>
+        </article>
+        <article class="panel fit reveal">
+          <h3>05 · 서비스 지표 분석</h3>
+          <div class="match">
+            <div>머지포인트에서 DAU·MAU를 매일 모니터링하며 지표 개선 전략을 수립 — 공고의 핵심 지표를 실무로 다룬 경험</div>
+            <div>유치·화상상담·결제·시술 전환율의 운영 KPI 4종 퍼널을 설계해 월간 운영, 경영진 보고 정례화</div>
+            <div>지표 하락 구간을 분리해 원인을 찾고 개선안으로 연결 — 전환 +7%p, 객단가 +21%, 재방문 +10%p</div>
+          </div>
+        </article>
+        <article class="panel fit reveal">
+          <h3>06 · 신규 플랫폼 기획 및 운영</h3>
+          <div class="match">
+            <div>창업 셋업 멤버로 병원 네트워크 사업을 발굴부터 구축, 운영, 안정화까지 0→1 완주</div>
+            <div>일본 크로스보더 사업의 운영 구조를 0에서 설계하고 반복 가능한 체계로 정착</div>
+          </div>
+        </article>
+        <article class="panel fit wide reveal">
+          <h3>07 · 제휴 및 비즈니스 협업</h3>
+          <div class="match">
+            <div>의료기관 약 10곳의 제휴 구조와 운영 정책 기반 구축 — 제휴는 계약이 아니라 양쪽의 운영이 맞물리는 설계</div>
+            <div>외부 파트너사와 함께 움직이는 제휴 서비스(현지 상담회·클리닉 연계)를 기획하고 운영하며 신규 비즈니스 모델을 검증</div>
+          </div>
+        </article>
+      </div>
+      <div class="plus-strip reveal" aria-label="우대사항 대응">
+        <span class="plus-chip">개발 이해도 — CRM 시스템 직접 구축, 개발팀과 구체적 언어로 소통</span>
+        <span class="plus-chip">데이터 분석 툴 — Supabase(SQL) · OpenAI 기반 데이터 파이프라인 운영</span>
+        <span class="plus-chip">사용자 경험 개선 — VOC 기반 기능·정책 개선 기획 반복</span>
+        <span class="plus-chip">플랫폼·모바일 앱 서비스 기획·운영 — 화상상담 앱 이뻐(IPPEO) 운영</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="closing">
+    <div class="wrap closing-grid">
+      <div>
+        <div class="eyebrow">Closing Statement</div>
+        <h2>헬스케어 플랫폼의 다음 단계는,<br>병원과 사용자를 모두 아는 기획에서 시작됩니다.</h2>
+        <p>미용의료 도메인의 현장 이해와 플랫폼 운영 경험, 데이터로 개선을 증명해온 방식으로 테크랩스 헬스케어사업실의 서비스를 함께 만들겠습니다 — 플랫폼 서비스 기획자 신유경입니다.</p>
+      </div>
+      <div class="contact-card">
+        <b>신유경 · Platform Service Planner</b>
+        <a href="mailto:ceres0409@gmail.com">ceres0409@gmail.com</a>
+        <a href="tel:010-3089-9889">010-3089-9889</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">© 2026 신유경 · Techlabs Platform Service Planner Portfolio</footer>
+
+<script>
+const targets = document.querySelectorAll('.reveal');
+const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+if ('IntersectionObserver' in window && !reduceMotion) {
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach((entry) => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('on');
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.12 });
+  targets.forEach((target, index) => {
+    target.style.transitionDelay = `${Math.min(index % 4 * 55, 165)}ms`;
+    observer.observe(target);
+  });
+} else {
+  targets.forEach((target) => target.classList.add('on'));
+}
+</script>
+</body>
+</html>
